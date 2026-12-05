@@ -1,5 +1,11 @@
 [
   {
+    "slug": "upcoming-events-december-2026",
+    "createdAt": "2026-12-01T00:00:00.000+02:00",
+    "title": "UPCOMING EVENTS: DECEMBER 2026",
+    "thumbnailUrl": "https://images.ctfassets.net/7qho9llfhoio/6YHQsIeNIyO9xvp4Zabydn/c61e853c0a37cb72f330c9f61e019732/Screenshot_2026-11-04_at_11.03.44.jpg"
+  },
+  {
     "slug": "upcoming-events-november-2026",
     "createdAt": "2026-11-04T00:00:00.000+02:00",
     "title": "UPCOMING EVENTS: NOVEMBER 2026",
@@ -970,11 +976,5 @@
     "createdAt": "2025-01-23T12:00:00.000+01:00",
     "title": "ELUSIVE ILLUSION",
     "thumbnailUrl": "https://images.ctfassets.net/7qho9llfhoio/2LlCpqoCI05wf91bj3I6Mq/779ceb472bac9cac7be7eaf65ea2f0cd/DC_-_BP_JAN25.jpg"
-  },
-  {
-    "slug": "upcoming-events-january-2025",
-    "createdAt": "2024-12-28T12:00:00.000+01:00",
-    "title": "UPCOMING EVENTS: January 2025",
-    "thumbnailUrl": "https://images.ctfassets.net/7qho9llfhoio/4I0Kg9A868gkPhPSgXX6dj/137ec80bee32eafd603f9cdb4a0fcd24/splash_mobile.jpg"
   }
 ]
