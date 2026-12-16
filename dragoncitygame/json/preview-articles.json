@@ -1,5 +1,11 @@
 [
   {
+    "slug": "new-in-dragon-city-titans-pass",
+    "createdAt": "2026-12-07T00:00:00.000+02:00",
+    "title": "NEW IN DRAGON CITY: TITANS PASS ❤️‍🔥",
+    "thumbnailUrl": "https://images.ctfassets.net/7qho9llfhoio/lmgtcYQ2bLREUo7jKynwT/d5faa7c1aa48dbc75011bf39bc3035ab/bg_slide_1.png"
+  },
+  {
     "slug": "upcoming-events-december-2026",
     "createdAt": "2026-12-01T00:00:00.000+02:00",
     "title": "UPCOMING EVENTS: DECEMBER 2026",
@@ -690,6 +696,12 @@
     "thumbnailUrl": "https://images.ctfassets.net/7qho9llfhoio/1N658T5TWto5t9hK90OqD3/b0a5ac3ea621d8a0efa4a23389f47c1f/1920x1080_News_April.jpg"
   },
   {
+    "slug": "new-in-dragon-city-titans-pass",
+    "createdAt": "2026-12-07T00:00:00.000+02:00",
+    "title": "NEW IN DRAGON CITY: TITANS PASS ❤️‍🔥",
+    "thumbnailUrl": "https://images.ctfassets.net/7qho9llfhoio/lmgtcYQ2bLREUo7jKynwT/d5faa7c1aa48dbc75011bf39bc3035ab/bg_slide_1.png"
+  },
+  {
     "slug": "upcoming-events-december-2026",
     "createdAt": "2026-12-01T00:00:00.000+02:00",
     "title": "UPCOMING EVENTS: DECEMBER 2026",
@@ -970,11 +982,5 @@
     "createdAt": "2025-01-30T12:00:00.000+01:00",
     "title": " UPCOMING EVENTS: February 2025",
     "thumbnailUrl": "https://images.ctfassets.net/7qho9llfhoio/2WEwkRHQarUQw0OqnapQlT/bcc768d6c8a9a3a31fd9e1dd5434f3db/splash_mobile_opt.jpg"
-  },
-  {
-    "slug": "dc-evasive-illusion-bp",
-    "createdAt": "2025-01-23T12:00:00.000+01:00",
-    "title": "ELUSIVE ILLUSION",
-    "thumbnailUrl": "https://images.ctfassets.net/7qho9llfhoio/2LlCpqoCI05wf91bj3I6Mq/779ceb472bac9cac7be7eaf65ea2f0cd/DC_-_BP_JAN25.jpg"
   }
 ]
