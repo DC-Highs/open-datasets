@@ -1,5 +1,11 @@
 [
   {
+    "slug": "upcoming-events-january-2027",
+    "createdAt": "2027-01-01T00:00:00.000+02:00",
+    "title": "UPCOMING EVENTS: JANUARY 2027",
+    "thumbnailUrl": "https://images.ctfassets.net/7qho9llfhoio/6YHQsIeNIyO9xvp4Zabydn/c61e853c0a37cb72f330c9f61e019732/Screenshot_2026-11-04_at_11.03.44.jpg"
+  },
+  {
     "slug": "new-in-dragon-city-titans-pass",
     "createdAt": "2026-12-07T00:00:00.000+02:00",
     "title": "NEW IN DRAGON CITY: TITANS PASS ❤️‍🔥",
@@ -696,6 +702,12 @@
     "thumbnailUrl": "https://images.ctfassets.net/7qho9llfhoio/1N658T5TWto5t9hK90OqD3/b0a5ac3ea621d8a0efa4a23389f47c1f/1920x1080_News_April.jpg"
   },
   {
+    "slug": "upcoming-events-january-2027",
+    "createdAt": "2027-01-01T00:00:00.000+02:00",
+    "title": "UPCOMING EVENTS: JANUARY 2027",
+    "thumbnailUrl": "https://images.ctfassets.net/7qho9llfhoio/6YHQsIeNIyO9xvp4Zabydn/c61e853c0a37cb72f330c9f61e019732/Screenshot_2026-11-04_at_11.03.44.jpg"
+  },
+  {
     "slug": "new-in-dragon-city-titans-pass",
     "createdAt": "2026-12-07T00:00:00.000+02:00",
     "title": "NEW IN DRAGON CITY: TITANS PASS ❤️‍🔥",
@@ -976,11 +988,5 @@
     "createdAt": "2025-02-04T12:00:00.000+01:00",
     "title": "DRAGON SOURCES",
     "thumbnailUrl": "https://images.ctfassets.net/7qho9llfhoio/5TtS7XAv3Bf9aCSxxDen8X/dc5090ebb5f5fdf49129f5574c47ec64/003.png"
-  },
-  {
-    "slug": "upcoming-events-february-2025",
-    "createdAt": "2025-01-30T12:00:00.000+01:00",
-    "title": " UPCOMING EVENTS: February 2025",
-    "thumbnailUrl": "https://images.ctfassets.net/7qho9llfhoio/2WEwkRHQarUQw0OqnapQlT/bcc768d6c8a9a3a31fd9e1dd5434f3db/splash_mobile_opt.jpg"
   }
 ]
